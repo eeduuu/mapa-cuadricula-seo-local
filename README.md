@@ -20,7 +20,7 @@ Todo sobre la herramienta, en su página: [dupavi.es/recursos/mapa-cuadricula-se
 
 ## Qué necesitas
 
-- Una cuenta de [DataForSEO](https://dataforseo.com/) con saldo. Cada punto cuesta 0,0006 $ con la velocidad normal (la prioritaria, el doble): una cuadrícula de 7 × 7 (49 puntos) sale por unos 3 céntimos de dólar (tarifa de diciembre de 2026). Antes de buscar, el cuaderno te dice lo que va a costar, y al acabar, el saldo que te queda.
+- Una cuenta de [DataForSEO](https://try.dataforseo.com/2blapm8fgnbf) con saldo. Cada punto cuesta 0,0006 $ con la velocidad normal (la prioritaria, el doble): una cuadrícula de 7 × 7 (49 puntos) sale por unos 3 céntimos de dólar (tarifa de diciembre de 2026). Antes de buscar, el cuaderno te dice lo que va a costar, y al acabar, el saldo que te queda. El enlace a DataForSEO es de afiliado: si te das de alta desde él, me llevo una comisión y a ti no te cuesta nada más.
 - Las claves de la API: el login y la contraseña que salen en tu panel de DataForSEO, en «API Access». Ojo: no son tu correo ni la contraseña con la que entras en la web.
 
 ## Cómo se usa
